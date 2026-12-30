@@ -4,7 +4,7 @@
 
 **Medicine Student | Founder | Creator | learning Networking |  Local AI - IoT | love to test abliterated models locally**
 
-[![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=0e75b6&style=flat-square)](https://github.com/keerthansimhs-studiio)
+[![Profile Views](https://komarev.com/ghpvc/?username=keerthansimhs-studiio&color=0e75b6&style=flat-square)](https://github.com/keerthansimhs-studiio)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](www.youtube.com/@Keerthansimha)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](instagram.com/thekeerthanssimha)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](instagram.com/rxkplorers)
