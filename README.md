@@ -33,8 +33,4 @@ Applying to Russian medical universities from India carries real financial risk 
 My ESP32 code, Three.js experiments, and DaVinci Resolve Fusion files are to be stored in the pinned repositories below. I am building an offline local AI assistant on a Raspberry Pi for my desk automations. One bottleneck broke my response times. The slowdown surprised me because it sits outside the model's RAM or processor limits. 
 
 
-<div align="center">
 
-![Keerthan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=keerthansimha-studios&show_icons=true&theme=tokyonight&hide_border=true)
-
-</div>
