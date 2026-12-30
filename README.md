@@ -2,7 +2,7 @@
 
 # Keerthan Suresh Simha
 
-**Medicine Student | Founder | Creator | learning Networking & Local AI - IoT**
+**Medicine Student | Founder | Creator | learning Networking |  Local AI - IoT | love to test abliterated models locally**
 
 [![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=0e75b6&style=flat-square)](https://github.com/keerthansimhs-studiio)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](www.youtube.com/@Keerthansimha)
@@ -19,7 +19,7 @@ If you are tired of smart home gear locking you into monthly subscriptions, frus
 
 ## What I love to Build
 
-Cloud-dependent smart home platforms stop working when your internet drops or a vendor shuts down its servers. Hardware should keep working offline. Between my medical classes in Russia, I wire up ESP32 boards, Arduinos, and Raspberry Pis to run local AI tools and home automations on a private network. When I step away from hardware, I build Three.js and Node.js web apps or cut YouTube videos and Reels in DaVinci Resolve.
+I love AI and believe everyone should have direct access to it. Hosted chatbots charge monthly fees and block normal prompts with heavy filters, so useful testing stops early. I run abliterated models locally. Testing uncensored weights on my own hardware is the most fun part of my work. Outside of AI, I build Three.js and Node.js web apps or cut YouTube videos and Reels in DaVinci Resolve.
 
 Creating custom Fusion motion graphics for every edit takes hours you could spend shooting footage. Before checking the code below, you can grab my media-free DaVinci Resolve Fusion project files straight from my repositories and drop them into your timeline right away.
 
